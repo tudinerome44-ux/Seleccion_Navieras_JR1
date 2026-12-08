@@ -13,35 +13,35 @@
   },
   "modalidad": "LCL",
   "cbm": 7.2,
-  "clase": "9",
+  "clase": "General",
   "dias_alm": 0,
-  "pmax": 1500,
+  "pmax": 1200,
   "tmax": 45,
   "cotizaciones": [
     {
       "naviera": "MSC",
-      "flete": 560,
-      "transito": 41
+      "flete": 510,
+      "transito": 42
     },
     {
       "naviera": "ONE",
-      "flete": 590,
-      "transito": 38
+      "flete": 525,
+      "transito": 40
     },
     {
       "naviera": "MAERSK",
-      "flete": 610,
+      "flete": 535,
       "transito": 36
     },
     {
       "naviera": "CMA CGM",
-      "flete": 575,
-      "transito": 43
+      "flete": 540,
+      "transito": 38
     },
     {
       "naviera": "EVERGREEN",
-      "flete": 540,
-      "transito": 47
+      "flete": 545,
+      "transito": 35
     }
   ]
 }
