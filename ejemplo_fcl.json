@@ -1,0 +1,51 @@
+{
+  "_ayuda": {
+    "contenedor": "Tipo de contenedor: 20', 40' o 40'HC.",
+    "contenedores": "Cantidad de contenedores a importar (n).",
+    "dias_demora": "D: dias que el cliente demora en devolver el contenedor vacio (demurrage). 0 si no se sabe.",
+    "modalidad": "FCL = contenedor completo | LCL = carga suelta consolidada. Define que cubo usa el script.",
+    "clase": "Peligrosidad: General o clase IMO (3, 4.1, 8, 9). General = carga normal (capa de abajo del cubo).",
+    "dias_alm": "Dias que la carga estara en el deposito temporal. Solo cobra los dias que pasen de los dias libres. 0 si no se sabe.",
+    "pmax": "Presupuesto maximo del cliente en USD (flete + costos logisticos). Si el total lo excede, la naviera se descarta.",
+    "tmax": "Plazo maximo de entrega que exige el cliente, en dias. Si el transito de la naviera lo excede, se descarta.",
+    "cotizaciones": "Lista de cotizaciones que manda el agente de carga en origen.",
+    "cotizaciones.naviera": "Nombre de la naviera (debe ser una de las 13 del catalogo).",
+    "cotizaciones.flete": "Flete internacional TOTAL de la operacion en USD, tal como lo cotizo el agente (no por contenedor).",
+    "cotizaciones.transito": "Dias de transito maritimo ofrecidos por esa naviera."
+  },
+  "modalidad": "FCL",
+  "contenedor": "40'HC",
+  "contenedores": 1,
+  "clase": "General",
+  "dias_demora": 0,
+  "dias_alm": 0,
+  "pmax": 3900,
+  "tmax": 38,
+  "cotizaciones": [
+    {
+      "naviera": "MSC",
+      "flete": 2650,
+      "transito": 35
+    },
+    {
+      "naviera": "YANG MING",
+      "flete": 2600,
+      "transito": 37
+    },
+    {
+      "naviera": "EVERGREEN",
+      "flete": 2700,
+      "transito": 34
+    },
+    {
+      "naviera": "OOCL",
+      "flete": 2750,
+      "transito": 31
+    },
+    {
+      "naviera": "ZIM",
+      "flete": 2580,
+      "transito": 41
+    }
+  ]
+}

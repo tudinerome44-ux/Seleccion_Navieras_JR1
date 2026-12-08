@@ -1,0 +1,7 @@
+streamlit>=1.50,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+openpyxl>=3.1,<4
+pulp>=3.0,<4
+plotly>=6,<7
+reportlab>=4,<5

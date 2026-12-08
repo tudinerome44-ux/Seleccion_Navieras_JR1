@@ -1,0 +1,47 @@
+{
+  "_ayuda": {
+    "cbm": "Volumen de la carga en m3 (entre 0 y 15). Con eso el script elige el rango (1-3, 3-6, 6-10, 10-15 m3).",
+    "modalidad": "FCL = contenedor completo | LCL = carga suelta consolidada. Define que cubo usa el script.",
+    "clase": "Peligrosidad: General o clase IMO (3, 4.1, 8, 9). General = carga normal (capa de abajo del cubo).",
+    "dias_alm": "Dias que la carga estara en el deposito temporal. Solo cobra los dias que pasen de los dias libres. 0 si no se sabe.",
+    "pmax": "Presupuesto maximo del cliente en USD (flete + costos logisticos). Si el total lo excede, la naviera se descarta.",
+    "tmax": "Plazo maximo de entrega que exige el cliente, en dias. Si el transito de la naviera lo excede, se descarta.",
+    "cotizaciones": "Lista de cotizaciones que manda el agente de carga en origen.",
+    "cotizaciones.naviera": "Nombre de la naviera (debe ser una de las 13 del catalogo).",
+    "cotizaciones.flete": "Flete internacional TOTAL de la operacion en USD, tal como lo cotizo el agente (no por contenedor).",
+    "cotizaciones.transito": "Dias de transito maritimo ofrecidos por esa naviera."
+  },
+  "modalidad": "LCL",
+  "cbm": 7.2,
+  "clase": "9",
+  "dias_alm": 0,
+  "pmax": 1500,
+  "tmax": 45,
+  "cotizaciones": [
+    {
+      "naviera": "MSC",
+      "flete": 560,
+      "transito": 41
+    },
+    {
+      "naviera": "ONE",
+      "flete": 590,
+      "transito": 38
+    },
+    {
+      "naviera": "MAERSK",
+      "flete": 610,
+      "transito": 36
+    },
+    {
+      "naviera": "CMA CGM",
+      "flete": 575,
+      "transito": 43
+    },
+    {
+      "naviera": "EVERGREEN",
+      "flete": 540,
+      "transito": 47
+    }
+  ]
+}
