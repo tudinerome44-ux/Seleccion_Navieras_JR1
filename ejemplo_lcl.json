@@ -24,7 +24,7 @@
       "transito": 42
     },
     {
-      "naviera": "ONE",
+      "naviera": "CMA CGM",
       "flete": 525,
       "transito": 40
     },
@@ -34,12 +34,12 @@
       "transito": 36
     },
     {
-      "naviera": "CMA CGM",
+      "naviera": "OOCL",
       "flete": 540,
       "transito": 38
     },
     {
-      "naviera": "EVERGREEN",
+      "naviera": "COSCO",
       "flete": 545,
       "transito": 35
     }
